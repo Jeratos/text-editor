@@ -1,0 +1,90 @@
+@import "tailwindcss";
+@import "katex/dist/katex.min.css";
+
+@layer utilities {
+  .editor-placeholder {
+    @apply absolute top-[1.125rem] left-[1.125rem] text-gray-400 pointer-events-none select-none;
+  }
+  
+  .editor-paragraph {
+    @apply mb-2 relative;
+  }
+
+  .editor-heading-h1 {
+    @apply text-3xl font-bold mb-4 mt-6 text-gray-900;
+  }
+
+  .editor-heading-h2 {
+    @apply text-2xl font-bold mb-3 mt-5 text-gray-900;
+  }
+
+  .editor-heading-h3 {
+    @apply text-xl font-bold mb-2 mt-4 text-gray-900;
+  }
+
+  .editor-quote {
+    @apply border-l-4 border-gray-300 pl-4 italic text-gray-600 my-4;
+  }
+
+  .editor-list-ul {
+    @apply list-disc list-inside mb-4 ml-4;
+  }
+
+  .editor-list-ol {
+    @apply list-decimal list-inside mb-4 ml-4;
+  }
+
+  .editor-listitem {
+    @apply mb-1;
+  }
+
+  .editor-text-bold {
+    @apply font-bold;
+  }
+
+  .editor-text-italic {
+    @apply italic;
+  }
+
+  .editor-text-underline {
+    @apply underline;
+  }
+
+  .editor-text-strikethrough {
+    @apply line-through;
+  }
+
+  .editor-text-code {
+    @apply font-mono bg-gray-100 px-1 py-0.5 rounded text-sm text-red-600;
+  }
+
+  .editor-code {
+    @apply font-mono bg-gray-100 p-4 rounded-lg block my-4 overflow-x-auto text-sm;
+  }
+
+  .editor-link {
+    @apply text-blue-600 hover:underline cursor-pointer;
+  }
+  
+  /* Table Styles */
+  .PlaygroundEditorTheme__table {
+    @apply border-collapse border border-gray-300 w-full my-4;
+  }
+
+  .PlaygroundEditorTheme__tableCell {
+    @apply border border-gray-300 p-2 min-w-[75px] align-top relative;
+  }
+
+  .PlaygroundEditorTheme__tableCellHeader {
+    @apply bg-gray-50 font-bold;
+  }
+
+  .PlaygroundEditorTheme__tableCellSelected {
+    @apply bg-blue-100;
+  }
+  
+  /* Math Styles */
+  .math-node-wrapper {
+    @apply inline-block;
+  }
+}

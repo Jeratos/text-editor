@@ -1,0 +1,5 @@
+{
+  "name": "Lexical Rich Text Editor",
+  "description": "A React-based rich text editor using Lexical with support for tables, math expressions, and local persistence.",
+  "requestFramePermissions": []
+}
